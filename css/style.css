@@ -80,15 +80,29 @@ section {
 }
 
 .container h1 {
+    margin: 10px;
+    padding: 10px;
+    margin: 30px;
     background-color: #B44343;
     text-align: center;
 }
 
 .row h3 {
     background-color: #B44343;
+    padding: 10px;
 
 }
 
-.row {
-    padding: 34px;
+article h3 {
+    margin-top: 30px;
+}
+
+.recipeimages {
+    display: flex;
+}
+
+.recipeimages img {
+    width: 50%;
+    border-radius: 30px;
+    padding: 10px;
 }
