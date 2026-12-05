@@ -20,19 +20,23 @@ function cardHTML(recipe) {
     `;
 }
 
-recipeList.innerHTML = recipes.map(cardHTML).join("");
-let savedCount = 0;
-recipeList.addEventListener("click", (event) => {
-  const btn = event.target.closest(".save-btn");
-  if (!btn) return;
-  const isSaved = btn.classList.toggle("savedCount");
-  btn.textContent = isSaved ? "Saved" : "Add to Saved";
-  btn.setAttribute("aria-pressed", isSaved);
-  savedCount = isSaved ? savedCount + 1 : savedCount - 1;
+if (recipeList) {
+  recipeList.innerHTML = recipes.map(cardHTML).join("");
+  let savedCount = 0;
+}
 
-  document.querySelector("#savedCount").textContent =
-    ` Saved Recipes = ${savedCount}`;
-});
+if (recipeList)
+  recipeList.addEventListener("click", (event) => {
+    const btn = event.target.closest(".save-btn");
+    if (!btn) return;
+    const isSaved = btn.classList.toggle("savedCount");
+    btn.textContent = isSaved ? "Saved" : "Add to Saved";
+    btn.setAttribute("aria-pressed", isSaved);
+    savedCount = isSaved ? savedCount + 1 : savedCount - 1;
+
+    document.querySelector("#savedCount").textContent =
+      ` Saved Recipes = ${savedCount}`;
+  });
 
 const themeBtn = document.querySelector("#themeBtn");
 themeBtn.addEventListener("click", () => {

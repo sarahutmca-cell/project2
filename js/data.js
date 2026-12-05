@@ -45,7 +45,7 @@ const recipes = [
     category: "Maki",
     description: "Smoked salmon, cream cheese, and cucumber rolled",
     image: "images/philroll.jpg",
-    difficulty: "Medium",
+    difficulty: "Easy",
     servings: 2,
   },
 
