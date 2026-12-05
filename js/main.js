@@ -56,3 +56,12 @@ if (readMoreBtn) {
     readMoreBtn.textContent = tips.hidden ? "Read More" : "Show Less";
   });
 }
+
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+
+if (message && charCount) {
+  message.addEventListener("input", () => {
+    charCount.textContent = `Characters: ${message.value.length}`;
+  });
+}
