@@ -5,7 +5,7 @@ const recipes = [
     category: "Maki",
     description: "Crab, avocado, and cucumber rolled in rice and seaweed rice.",
     image: "images/calroll.jpg",
-    difficulity: "Easy",
+    difficulty: "Easy",
     servings: 2,
   },
 
@@ -15,7 +15,7 @@ const recipes = [
     category: "Maki",
     description: "Fresh tuna mixed with spicy sauce",
     image: "images/tunaroll.jpg",
-    difficulity: "Medium",
+    difficulty: "Medium",
     servings: 2,
   },
 
@@ -25,7 +25,7 @@ const recipes = [
     category: "Specialty Roll",
     description: "California roll tipped with assorted fresh fish",
     image: "images/rainroll.png",
-    difficulity: "Medium",
+    difficulty: "Medium",
     servings: 3,
   },
 
@@ -35,7 +35,7 @@ const recipes = [
     category: "Specialty Roll",
     description: "Shrimp Tempura, avocado and eel sauce",
     image: "images/dragroll.jpg",
-    difficulity: "Difficult",
+    difficulty: "Difficult",
     servings: 2,
   },
 
@@ -45,7 +45,7 @@ const recipes = [
     category: "Maki",
     description: "Smoked salmon, cream cheese, and cucumber rolled",
     image: "images/philroll.jpg",
-    difficulity: "Medium",
+    difficulty: "Medium",
     servings: 2,
   },
 
@@ -56,7 +56,7 @@ const recipes = [
     description:
       "Salmon tempura, avocado, and cucumber rolled in rice and seaweed rice.",
     image: "images/salmonroll.jpg",
-    difficulity: "Medium",
+    difficulty: "Medium",
     servings: 2,
   },
 
@@ -66,7 +66,7 @@ const recipes = [
     category: "Specialty Roll",
     description: "Fresh avocado topped and seasoned rice",
     image: "images/torcroll.jpg",
-    difficulity: "Difficult",
+    difficulty: "Difficult",
     servings: 4,
   },
 
@@ -76,7 +76,7 @@ const recipes = [
     category: "Tempura Roll",
     description: "Crispy soft-shell crab paired with avocado.",
     image: "images/spider.png",
-    difficulity: "Difficult",
+    difficulty: "Difficult",
     servings: 3,
   },
 ];

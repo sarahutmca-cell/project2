@@ -9,7 +9,7 @@ function cardHTML(recipe) {
                 <p>${recipe.category}</p>
                     <h3 class="card-title">${recipe.title}</h3>
                 <p>${recipe.description}</p>
-                <p>Difficulty: ${recipe.difficulity}</p>
+                <p>Difficulty: ${recipe.difficulty}</p>
                 <p>Servings: ${recipe.servings}</p>
                 <button type="button" class="btn-solid theme-primary save-btn" data-recipe-id="${recipe.id}" aria-pressed="false">
                 Add to Save
@@ -21,11 +21,24 @@ function cardHTML(recipe) {
 }
 
 recipeList.innerHTML = recipes.map(cardHTML).join("");
-
+let savedCount = 0;
 recipeList.addEventListener("click", (event) => {
   const btn = event.target.closest(".save-btn");
   if (!btn) return;
-  const isSaved = btn.classList.toggle("is-saved");
-  btn.textContent = isSaved ? "Saved" : "Add to Save";
+  const isSaved = btn.classList.toggle("savedCount");
+  btn.textContent = isSaved ? "Saved" : "Add to Saved";
   btn.setAttribute("aria-pressed", isSaved);
+  savedCount = isSaved ? savedCount + 1 : savedCount - 1;
+
+  document.querySelector("#savedCount").textContent =
+    ` Saved Recipes = ${savedCount}`;
+});
+
+const themeBtn = document.querySelector("#themeBtn");
+themeBtn.addEventListener("click", () => {
+  const root = document.documentElement;
+  const goDark = root.getAttribute("data-bs-theme") !== "dark";
+  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+  themeBtn.textContent = goDark ? "🌑" : "🌕";
+  themeBtn.setAttribute("aria-pressed", goDark);
 });
