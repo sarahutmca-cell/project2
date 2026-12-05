@@ -46,3 +46,13 @@ themeBtn.addEventListener("click", () => {
   themeBtn.textContent = goDark ? "🌑" : "🌕";
   themeBtn.setAttribute("aria-pressed", goDark);
 });
+
+const readMoreBtn = document.querySelector("#readMoreBtn");
+const tips = document.querySelector("#tips");
+
+if (readMoreBtn) {
+  readMoreBtn.addEventListener("click", () => {
+    tips.hidden = !tips.hidden;
+    readMoreBtn.textContent = tips.hidden ? "Read More" : "Show Less";
+  });
+}
