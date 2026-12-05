@@ -1,11 +1,12 @@
 const recipeList = document.querySelector("#recipe-list");
+let savedCount = 0;
 
 function cardHTML(recipe) {
   return `
         <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
+        <div class="card h-100 recipe-card">
                 <img src="${recipe.image}" class="card-img-top" alt="${recipe.title}">
-                <div class="card-body">
+                <div class="card-body recipe-card-body">
                 <p>${recipe.category}</p>
                     <h3 class="card-title">${recipe.title}</h3>
                 <p>${recipe.description}</p>
@@ -22,7 +23,6 @@ function cardHTML(recipe) {
 
 if (recipeList) {
   recipeList.innerHTML = recipes.map(cardHTML).join("");
-  let savedCount = 0;
 }
 
 if (recipeList)
