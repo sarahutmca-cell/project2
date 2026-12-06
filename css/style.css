@@ -18,6 +18,11 @@
     --bs-theme-contrast: #FFFFFF;
 }
 
+@font-face {
+    font-family: font1;
+    src: url(fonts/font1.ttf);
+}
+
 .recipe-card {
     padding: 10px;
     margin: 10px;
@@ -40,20 +45,42 @@
     width: 80%;
 }
 
+#questions {
+    text-align: center;
+    padding: 10px;
+    background-color: #8d5858;
+
+
+}
+
+.tip h2 {
+    padding: 10px;
+    margin: 20px;
+    background-color: #8d5858;
+
+}
+
 .hero-text {
     position: absolute;
     text-align: center;
     color: white;
     margin: 0;
-    font-size: large;
-    font-style: italic;
+    font-size: x-large;
 }
 
 .hero-text h1 {
+    font-family: font1;
     text-align: center;
-    font-size: 100px;
+    font-size: 180px;
     color: white;
 }
+
+.hero-text p {
+    text-align: center;
+    color: white;
+    font-style: italic;
+}
+
 
 footer {
     background-color: #B44343;
@@ -151,6 +178,7 @@ article h3 {
     margin: 10px;
     padding: 10px;
     background-color: #8d5858;
+    border: solid 1px;
 }
 
 
@@ -164,6 +192,7 @@ article h3 {
     .recipeimages img {
         width: 30%;
     }
+
 
     .cssrecipe {
         grid-template-columns: 1fr 1fr;

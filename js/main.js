@@ -45,19 +45,21 @@ if (recipeList)
 
 //this btn is used to switch themes around from DARK TO LIGHT//
 const themeBtn = document.querySelector("#themeBtn");
-themeBtn.addEventListener("click", () => {
-  const root = document.documentElement;
-  const goDark = root.getAttribute("data-bs-theme") !== "dark";
-  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-  themeBtn.textContent = goDark ? "🌑" : "🌕";
-  themeBtn.setAttribute("aria-pressed", goDark);
-});
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+    themeBtn.textContent = goDark ? "🌑" : "🌕";
+    themeBtn.setAttribute("aria-pressed", goDark);
+  });
+}
 
 //Shows more details upon clicking on readmore button//
 const readMoreBtn = document.querySelector("#readMoreBtn");
 const tips = document.querySelector("#tips");
 
-if (readMoreBtn) {
+if (readMoreBtn && tips) {
   readMoreBtn.addEventListener("click", () => {
     tips.hidden = !tips.hidden;
     readMoreBtn.textContent = tips.hidden ? "Read More" : "Show Less";
