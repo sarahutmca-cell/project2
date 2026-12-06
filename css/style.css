@@ -5,6 +5,11 @@
     --bs-primary-border: #000000;
     --bs-primary-focus-ring: #B44343;
     --bs-primary-contrast: #FFFFFF;
+    --spacing-small: 10px;
+    --spacing-medium: 20px;
+    --spacing-large: 35px;
+    --radius-card: 20px;
+
 }
 
 .btn-solid.theme-primary {
@@ -57,7 +62,7 @@ footer {
     width: 100%;
     Padding: 10px;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 30px;
 }
 
 .cssrecipe {
@@ -85,7 +90,7 @@ section {
 }
 
 .rowitems h2 {
-    background-color: #B44343;
+    background-color: #b82a2a;
 
 }
 
@@ -98,6 +103,14 @@ section {
 #themeBtn {
     width: 70%;
 }
+
+.rowitems h3 {
+    background-color: #B44343;
+    padding: 10px;
+
+
+}
+
 
 .container h2 {
     text-align: center;
@@ -133,13 +146,23 @@ article h3 {
     padding: 10px;
 }
 
+
+.sidebar {
+    margin: 10px;
+    padding: 10px;
+    background-color: #8d5858;
+}
+
+
+
+
 @media (min-width: 768px) {
     .recipeimages {
         flex-direction: row;
     }
 
     .recipeimages img {
-        width: 50%;
+        width: 30%;
     }
 
     .cssrecipe {
