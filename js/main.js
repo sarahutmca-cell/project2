@@ -40,7 +40,7 @@ if (recipeList)
     savedCount = isSaved ? savedCount + 1 : savedCount - 1;
 
     document.querySelector("#savedCount").textContent =
-      ` Saved Recipes = ${savedCount}`;
+      ` My Saved Recipes ✦  ${savedCount}`;
   });
 
 //this btn is used to switch themes around from DARK TO LIGHT//

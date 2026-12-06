@@ -71,7 +71,7 @@
 .hero-text h1 {
     font-family: font1;
     text-align: center;
-    font-size: 180px;
+    font-size: 80px;
     color: white;
 }
 
@@ -103,6 +103,10 @@ footer {
 section {
     margin-top: 35px;
     margin-bottom: 35px;
+}
+
+#savedCount {
+    margin-right: 20px;
 }
 
 .accordion {
@@ -199,5 +203,11 @@ article h3 {
         align-items: center;
     }
 
+    .hero-text h1 {
+        font-family: font1;
+        text-align: center;
+        font-size: 180px;
+        color: white;
+    }
 
 }
