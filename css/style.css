@@ -32,7 +32,7 @@
 }
 
 .carousel-item img {
-    width: 90%;
+    width: 80%;
 }
 
 .hero-text {
@@ -40,11 +40,13 @@
     text-align: center;
     color: white;
     margin: 0;
+    font-size: large;
+    font-style: italic;
 }
 
 .hero-text h1 {
     text-align: center;
-    font-size: 80px;
+    font-size: 100px;
     color: white;
 }
 
@@ -59,7 +61,8 @@ footer {
 }
 
 .cssrecipe {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
     margin-left: auto;
     gap: 15px;
@@ -73,6 +76,27 @@ section {
 .accordion {
     margin-top: 30px;
     margin-bottom: 40px;
+}
+
+.container h4 {
+    margin-bottom: 45px;
+    text-align: center;
+    font-style: italic;
+}
+
+.rowitems h2 {
+    background-color: #B44343;
+
+}
+
+.save-btn.savedCount {
+    background-color: #B79A9A;
+    color: #B44343;
+    border-color: #000000;
+}
+
+#themeBtn {
+    width: 70%;
 }
 
 .container h2 {
@@ -117,4 +141,11 @@ article h3 {
     .recipeimages img {
         width: 50%;
     }
+
+    .cssrecipe {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+
 }

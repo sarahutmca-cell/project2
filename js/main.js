@@ -1,6 +1,8 @@
 const recipeList = document.querySelector("#recipe-list");
 let savedCount = 0;
 
+// HTML for each recipe card//
+
 function cardHTML(recipe) {
   return `
         <div class="col-12 md:col-6 lg:col-4">
@@ -12,6 +14,7 @@ function cardHTML(recipe) {
                 <p>${recipe.description}</p>
                 <p>Difficulty: ${recipe.difficulty}</p>
                 <p>Servings: ${recipe.servings}</p>
+                <a href="detail.html" class="btn-solid theme-secondary"> Details</a>
                 <button type="button" class="btn-solid theme-primary save-btn" data-recipe-id="${recipe.id}" aria-pressed="false">
                 Add to Save
                 </button>
@@ -20,6 +23,8 @@ function cardHTML(recipe) {
         </div>
     `;
 }
+
+// Conditioning if by saving and unsaving recipes//
 
 if (recipeList) {
   recipeList.innerHTML = recipes.map(cardHTML).join("");
@@ -38,6 +43,7 @@ if (recipeList)
       ` Saved Recipes = ${savedCount}`;
   });
 
+//this btn is used to switch themes around from DARK TO LIGHT//
 const themeBtn = document.querySelector("#themeBtn");
 themeBtn.addEventListener("click", () => {
   const root = document.documentElement;
@@ -47,6 +53,7 @@ themeBtn.addEventListener("click", () => {
   themeBtn.setAttribute("aria-pressed", goDark);
 });
 
+//Shows more details upon clicking on readmore button//
 const readMoreBtn = document.querySelector("#readMoreBtn");
 const tips = document.querySelector("#tips");
 
@@ -57,6 +64,7 @@ if (readMoreBtn) {
   });
 }
 
+//used to show the count of characters when users are typing//
 const message = document.querySelector("#message");
 const charCount = document.querySelector("#charCount");
 
